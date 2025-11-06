@@ -1,26 +1,27 @@
 .menuArriba li{
     color:red;
     display: inline;
-    padding: 10 Px;
+    padding: 10px;
     }
 
 
 .menuArriba li a:hover {
         background-color: black;
         color:pink;
-        padding: 10Px;
+        padding: 10px;
         text-decoration: none;
-        border-radius: 20Px;
+        border-radius: 20px;
     }
 
 input [type="text"]{
-    padding: 10Px;
+    padding: 10px;
     display: block;
 }
 input[type="submit"]{
-    margin: 20Px;
-    padding: 5Px;
-    border-radius: 5Px;
+    margin: 20px;
+    padding: 5px;
+    border-radius: 5px;
     color:blueviolet;
+    background-color: brown;
 
 }
